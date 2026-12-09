@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prototype library</title>
+  <script>
+    // GitHub Pages serves this for application routes without a static file.
+    const [, library, project, ...route] = location.pathname.split('/');
+    if (library === 'prototype-library' && /^[a-z0-9-]+$/.test(project ?? '') &&
+        route.some(Boolean) && !route.some(part => part.includes('.'))) {
+      try {
+        sessionStorage.setItem('lattice-prototype:spa-redirect', location.pathname + location.search);
+      } catch {
+        // The project can still open when session storage is unavailable.
+      }
+      location.replace(`/prototype-library/${project}/`);
+    }
+  </script>
+</head>
+<body>
+  <main>
+    <h1>Page unavailable</h1>
+    <p><a href="/prototype-library/">Open the prototype library</a></p>
+  </main>
+</body>
+</html>

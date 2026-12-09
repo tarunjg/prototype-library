@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse Tarun’s interactive prototypes.">
+    <meta name="theme-color" content="#f6f3ee">
+    <title>Tarun’s prototype library</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --background: #f6f3ee;
+        --surface: #fffcf8;
+        --ink: #201c29;
+        --muted: #5e5666;
+        --line: #d9d1dc;
+        --accent: #4b356a;
+        --accent-hover: #392552;
+        --serif: Georgia, "Times New Roman", serif;
+        --sans: system-ui, -apple-system, sans-serif;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--background);
+        font: 1rem/1.6 var(--sans);
+      }
+
+      main {
+        width: min(100% - 2.5rem, 62rem);
+        margin-inline: auto;
+        padding-block: clamp(3rem, 11vw, 8rem);
+      }
+
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+
+      h1,
+      h2 {
+        font-family: var(--serif);
+        font-weight: 400;
+        text-wrap: balance;
+      }
+
+      h1 {
+        max-width: 18ch;
+        margin-bottom: clamp(2rem, 6vw, 4.5rem);
+        font-size: clamp(2.7rem, 8vw, 5.6rem);
+        line-height: 0.99;
+        letter-spacing: -0.05em;
+      }
+
+      .prototypes {
+        display: grid;
+        gap: 1rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .prototype {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 1.5rem 2rem;
+        padding: clamp(1.25rem, 4vw, 2.5rem);
+        border: 1px solid var(--line);
+        border-radius: 1rem;
+        background: var(--surface);
+      }
+
+      .prototype h2 {
+        font-size: clamp(1.9rem, 4vw, 2.8rem);
+        line-height: 1.08;
+        letter-spacing: -0.035em;
+      }
+
+      .prototype p {
+        max-width: 42ch;
+        margin-top: 0.55rem;
+        color: var(--muted);
+      }
+
+      .open-demo {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 2.875rem;
+        padding: 0.5rem 1rem;
+        border-radius: 0.5rem;
+        color: #fff;
+        background: var(--accent);
+        font-weight: 650;
+        text-decoration: none;
+      }
+
+      .open-demo:hover {
+        background: var(--accent-hover);
+      }
+
+      .open-demo:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+      }
+
+      @media (max-width: 31rem) {
+        .open-demo {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Tarun’s prototype library</h1>
+      <ul class="prototypes" role="list">
+        <li>
+          <article class="prototype">
+            <div>
+              <h2>Pace at Innovation Day</h2>
+              <p>Walk through the Pace prototype, starting with the Slack experience.</p>
+            </div>
+            <a class="open-demo" href="./pace/slack/">Open Pace demo</a>
+          </article>
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>
