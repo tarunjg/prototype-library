@@ -14,9 +14,9 @@
 
 ## 2. Avery checks the evidence and makes the call
 
-*Open Alisha Patel. Pause on Evidence. Point to Salesforce’s quota figure, then to her 1:1 note. Choose Alisha to lead Atlas. In the context box, enter the sentence below or edit the suggested reply in your own words. Save and review plan → Approve staffing plan.*
+*In Lower on both, open Alisha Patel. Pause on Evidence. Point to Salesforce’s quota figure, then to her 1:1 note. Choose Alisha to lead Atlas. In the context box, enter the sentence below or edit the suggested reply in your own words. Save and review plan → Approve staffing plan.*
 
-> “Alisha still has two accounts to cover. But look at the evidence. Salesforce shows 108% of quota. Her review calls out discovery, and in her 1:1 she asked for a stretch. I’ve also watched her run two Atlas calls. That’s why I’m choosing her.”
+> “Pace puts Alisha low on both. I see the capacity issue. She has two accounts to cover. On readiness, I have a different read. Salesforce shows 108% of quota. Her review calls out discovery, and in her 1:1 she asked for a stretch. I’ve also watched her run two Atlas calls. That’s why I’m choosing her.”
 
 **Suggested wording.** “Alisha found the real buyer question on both calls. Dylan does his best work once there’s a playbook. I want Alisha leading discovery.”
 
