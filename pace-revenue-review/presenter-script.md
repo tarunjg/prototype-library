@@ -32,4 +32,4 @@
 
 > “Five of six people answered. Clarity is 4.2 out of five. How people feel about the pilot is 3.2. Lena says, ‘I’m on board if I have backup.’ So I’m telling her, ‘If CivicWorks needs you while you’re with Harbor County, I’ll take that call.’”
 
-**Optional detour.** Open Ethan’s 1:1 from retention to show how Avery handles the open RevOps role. The main run shows configuration in Acme Rhythms.
+**For a six-minute slot**, pause after staffing approval. Open retention actions and book Ethan’s 1:1. “Before I ask Ethan to own the forecast, I want to hear what I can take off his plate.” Then open Slack from the sidebar and continue with Avery’s handoff.
