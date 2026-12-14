@@ -1,49 +1,49 @@
 # Pace at Acme | Who should lead Atlas?
 
-[Start a fresh demo in Insights](https://tarunjg.github.io/prototype-library/pace-revenue-review/insights/?start=fresh). Allow about five minutes. Use the same tab through both Slack characters and the two-week check-in. Italics are click cues. Messages, invites, evidence and survey scores are demo data.
+[Start fresh in Insights](https://tarunjg.github.io/prototype-library/pace-revenue-review/insights/?start=fresh). Use one tab. Allow six minutes for the main story or seven with Ethan. Italics are presenter cues. People, bookings, meeting invitations, and pulse results are simulated.
 
-## 1. Avery changes what Insights shows her
+## 1. Avery sets up her decision · 1 minute
 
-*Start on the Challenge and Quarterly OKRs. Open staffing plan and point to Dylan Choi’s Proposed badge. Choose Review sales signals, then Configure next to Department signals.*
+*Point to the quarterly OKR. Open staffing plan → Review sales signals → Configure next to Department signals. Replace Instructions for signals with “Start with Sales. Compare capacity and opportunity readiness in a matrix.” Switch off Time saved, then Apply changes.*
 
-> “I’m Avery, Acme’s CRO. We have a $1.5 million bookings gap and three qualified opportunities for Atlas, our new AI product. Pace proposes Dylan to lead sales. Before I decide, I want to see who has room for this and who’s ready to build something new.”
+“I’m Avery, Acme’s CRO. We’re $1.5 million short of our bookings goal. Our new AI product, Atlas, has three qualified opportunities and nobody clearly leading sales. Pace has put Dylan forward. To make this call, I want to see two things about my sales team. Who has the capacity, and who’s ready to build a sales motion from scratch? I can ask Pace to show me exactly that.”
 
-*In Instructions for signals, replace the existing text with* **Start with Sales. Compare capacity and opportunity readiness in a matrix.** *Turn off Time saved in the left column. Point to the updated Output preview and choose Apply changes. Show the Sales filter and the two new axes.*
+## 2. Avery brings her own judgment · 1 minute
 
-> “For this decision I only need Sales, and I can take time saved off my page. Now I can look at capacity alongside readiness.”
+*Under Lower on both, open Alisha Patel → Choose Alisha to lead Atlas. Start the placement note with “I watched Alisha run two Atlas discovery calls.” Click Review evidence. Point to Salesforce attainment and the 1:1. Return to Placement context to finish the same note. Save and review plan → Approve staffing plan.*
 
-## 2. Avery checks the evidence and makes the call
+“Here’s someone I think we’re undervaluing. Alisha hit 108% of her public-sector quota. Her review calls out discovery, and she’s asked for a stretch. I was on those two Atlas calls. When the buyer gave a vague answer, Alisha found the actual problem. That’s the part I can add. Dylan is stretched and does his best work once there’s a playbook. I want Alisha to write the first one.”
 
-*In Lower on both, open Alisha Patel. Pause on Evidence. Point to Salesforce’s quota figure, then to her 1:1 note. Choose Alisha to lead Atlas. In the context box, enter the sentence below or edit the suggested reply in your own words. Save and review plan → Approve staffing plan.*
+*Pause on the approved roster and the generated plan.*
 
-> “Pace puts Alisha low on both. I see the capacity issue. She has two accounts to cover. On readiness, I have a different read. Salesforce shows 108% of quota. Her review calls out discovery, and in her 1:1 she asked for a stretch. I’ve also watched her run two Atlas calls. That’s why I’m choosing her.”
+“Alisha leads sales, Alina owns the rollout, and Leo and Bianca cover outbound and demand generation. Lena can take Alisha’s two public-sector accounts. Now I need each person to know what’s changing for them.”
 
-**Suggested wording.** “Alisha found the real buyer question on both calls. Dylan does his best work once there’s a playbook. I want Alisha leading discovery.”
+## 3. Avery hands off the work · 1 minute
 
-*Show the approved roster as the rollout plan becomes ready.*
+*Open in Slack → Draft handoffs. Open the Atlas transition plan attachment. Point to Customer handoff and Open decision, then close the preview. Approve and send. In #atlas-rollout, send Avery’s announcement. View handoff as Alisha.*
 
-> “Alisha leads sales. Alina owns the overall rollout. Lena will cover Alisha’s two public-sector accounts. Now I need people to hear what that means for them.”
+“Here’s the team’s transition plan in Notion. Lena can see the two accounts she’s taking over. Everyone can see that RevOps is still open until Ethan and I talk. Pace also drafted a different Slack note for each person. I’ll send those and post the announcement. Here’s the handoff Alisha actually receives from me.”
 
-## 3. Avery sends the handoff in Slack
+## 4. Alisha shapes the kickoff · 1½ minutes
 
-*Open in Slack → Draft handoffs. In Avery’s private Pace conversation, review the drafts and choose Approve and send. In #atlas-rollout, click the send arrow on Avery’s announcement. Choose View handoff as Alisha.*
+*Plan kickoff with Pace. Show the proposed kickoff and Lena handoff. Click Edit invites. Enter “Add 20 minutes with Dylan before kickoff. I want his read on the buyers.” Choose Update proposal. Point to the new 9:15 meeting above the 10:00 kickoff. Confirm and send → Open kickoff draft in #atlas-rollout → send the post. Open Atlas sales kickoff and advance once to Who owns the pilot? Close the deck.*
 
-> “Pace drafted individual notes and a team announcement. I can edit the wording before anything goes out. Here’s the message Alisha actually gets from me.”
+“I’m Alisha now. Pace found time for kickoff and a handoff with Lena. There’s one conversation I want first. Dylan knows these buyers, and I’d like his read before I bring the team together. There’s my revised morning. I’ll send the invites.”
 
-## 4. Alisha decides how to kick off
+“Pace also made the deck I’ll use in the meeting. I can show everyone who owns what, how Atlas helps a buyer, and what we need to learn on the first call. The decision I want us to leave with is simple. Which buyer will we call first, and who will make the call?”
 
-*From Avery’s DM, choose Plan kickoff with Pace. Look at the two proposed meetings, then choose Book Dylan first and send invites. Point to Dylan’s 9:15 slot before the 10 o’clock kickoff. Open kickoff draft in #atlas-rollout and post it with the send arrow. Open Atlas sales kickoff, advance to Who owns the pilot?, then close the deck.*
+## 5. Avery sees how it landed · 1½ minutes
 
-> “I’m Alisha now. Dylan and I know these buyers. I want twenty minutes with him before we bring everyone together. Pace books that, keeps the team kickoff and Lena’s handoff, and drafts the slides I’ll present. Here’s who owns what. Our first decision together is which buyer to call.”
+*Review rollout in Acme Rhythms. On Rhythm overview, point to the numbered steps, Rippling, and Notion. Open Atlas rollout. Show the completed handoffs, kickoff, and post. Edit rhythm → change Follow-up (days) from 7 to 14 → Save rhythm → Open check-in in Slack.*
 
-## 5. Avery sees how the decision landed
+“This is Acme’s rhythm for any team transition. A manager approves a change, Pace checks the roster, drafts the handoffs, and sets up kickoff. Atlas is one run of that rhythm. I can see what actually happened. For this team, I want the check-in two weeks out so they’ve had time to work together.”
 
-*Review rollout in Acme Rhythms. Point to the completed handoffs, invites and team post. Edit rhythm → change Follow-up (days) from 7 to 14 → Save rhythm → Open check-in in Slack.*
+*Back in Avery’s private Slack conversation, show the pulse and then Lena’s separately shared note. Review DM to Lena → Send DM to Lena.*
 
-> “The handoff went out. I want to give the team two weeks to work together, then check whether they understand their roles and have what they need.”
+“Five of six people responded. ‘I know what I own’ is at 4.2 out of five. How people feel about the pilot is lower, at 3.2. That gives me a question to follow up on. Lena told me separately, ‘I’m on board if I have backup.’ So I can give her a concrete answer. If CivicWorks calls while she’s with Harbor County, I’ll take it. That’s what I needed to know two weeks after making the staffing decision.”
 
-*In Avery’s private Slack conversation, pause on the pulse. Point to Lena’s separately shared note. Review DM to Lena → Send DM to Lena. End on the delivered message.*
+## Optional minute with Ethan
 
-> “Five of six people answered. ‘I know what I own’ averaged 4.2 out of five. ‘I feel good about how the pilot is going’ averaged 3.2. Lena also shared a note with me. ‘I’m on board if I have backup.’ Here’s what I can offer. If CivicWorks calls while she’s handling Harbor County, I’ll take it.”
+*After staffing approval, open retention actions. On Ethan’s row, open Explore comp adjustment. Move the slider from 5% to 6% and back. At 5%, point to the $7,400 annual cost and $6,600 remaining in the shared Revenue budget. Done → Book a 1:1. Show the guest-facing description and Avery’s numbered private notes. Book 1:1. Preview private reminder in Slack → Back to Pace messages. This shows what Avery receives 15 minutes before the call and returns you to her rollout.*
 
-**For a six-to-seven-minute slot**, pause after staffing approval. Open retention actions → Book a 1:1 on Ethan Brooks’s row. Show his invite and Avery’s private prep, then Book 1:1 → Done. “Before I ask Ethan to own the forecast, I want to hear what I can take off his plate.” Use Slack in the sidebar to continue with Avery’s handoff.
+“Before I ask Ethan to own the Atlas forecast, I want to hear what’s been taking up his time. I can explore a pay adjustment against the same budget Sales and Marketing use. For today, I’m booking time with him. He gets a normal invitation. I get a private reminder to thank him for fixing the forecast, ask what I can take off his plate, and check with Finance before making a commitment.”
